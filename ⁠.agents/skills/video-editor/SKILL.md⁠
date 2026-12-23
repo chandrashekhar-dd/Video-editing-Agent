@@ -1,0 +1,1 @@
+⁠Read only work/summary.txt. Never inspect video frames or list raw directories. Output ONLY minified JSON to work/edl.json with schema: {"segs":[{"s":0,"e":5,"src":"clip.mp4","txt":"caption"}]}. Keep total segments concise; reuse source filenames verbatim from work/summary.txt. Pause for user approval before running render.py. After approval, run python3 render.py.
